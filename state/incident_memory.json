@@ -1,19 +1,11 @@
 {
   "agent_name": "AegisPulse Incident Commander",
   "baseline_latency_ms": {
-    "https://api.github.com": 98.84,
-    "https://pypi.org/pypi/streamlit/json": 79.97,
-    "https://httpbin.org/status/200": 152.1
+    "https://api.github.com": 118.93,
+    "https://pypi.org/pypi/streamlit/json": 78.69,
+    "https://httpbin.org/status/200": 158.07
   },
   "incident_history": [
-    {
-      "timestamp_utc": "2026-11-17T01:23:03.946927+00:00",
-      "target_repo": "streamlit/streamlit",
-      "severity": "SEV-3 NOMINAL",
-      "risk_score": 15.8,
-      "new_commits_detected": 3,
-      "summary": "**AegisPulse Incident Report: SEV-3 NOMINAL**\n\n*   **Health:** System remains fully operational; zero outages and zero DNS failures detected.\n*   **Root-Cause Signal:** Observed negative latency drift (-75% to -92%) indi"
-    },
     {
       "timestamp_utc": "2026-11-17T15:18:51.592967+00:00",
       "target_repo": "streamlit/streamlit",
@@ -245,6 +237,14 @@
       "risk_score": 31.4,
       "new_commits_detected": 0,
       "summary": "* **Health Status:** SEV-3 Nominal. All endpoints (GitHub, PyPI, httpbin) returned 200 OK; no outages detected.\n* **Root-Cause Signal:** High latency drift (up to 55.6% above baseline) detected on GitHub API probes, indi"
+    },
+    {
+      "timestamp_utc": "2026-11-29T14:50:36.550977+00:00",
+      "target_repo": "streamlit/streamlit",
+      "severity": "SEV-3 NOMINAL",
+      "risk_score": 31.4,
+      "new_commits_detected": 0,
+      "summary": "**AegisPulse Incident Report: SEV-3 NOMINAL**\n\n*   **Health:** System stable; all endpoints returning 200 OK. No outages detected.\n*   **Root-Cause Signal:** Elevated latency drift (67.7%) detected on `api.github.com` pr"
     }
   ],
   "seen_commit_shas": [
@@ -319,6 +319,6 @@
     "04884fb17d902c5e8066f60bc4bcc16b371f3ab6",
     "5f96a49730c615df4c9f40981ca05675e7d8d749"
   ],
-  "total_autonomous_runs": 38,
-  "last_run_utc": "2026-11-29T04:53:35.823533+00:00"
+  "total_autonomous_runs": 39,
+  "last_run_utc": "2026-11-29T14:50:36.550977+00:00"
 }
