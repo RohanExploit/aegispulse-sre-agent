@@ -1,19 +1,11 @@
 {
   "agent_name": "AegisPulse Incident Commander",
   "baseline_latency_ms": {
-    "https://api.github.com": 78.35,
-    "https://pypi.org/pypi/streamlit/json": 57.05,
-    "https://httpbin.org/status/200": 187.06
+    "https://api.github.com": 60.36,
+    "https://pypi.org/pypi/streamlit/json": 53.46,
+    "https://httpbin.org/status/200": 135.5
   },
   "incident_history": [
-    {
-      "timestamp_utc": "2026-11-18T14:54:38.794887+00:00",
-      "target_repo": "streamlit/streamlit",
-      "severity": "SEV-3 NOMINAL",
-      "risk_score": 15.8,
-      "new_commits_detected": 3,
-      "summary": "* **Health**: System is nominal (SEV-3). All external probes (GitHub, PyPI, httpbin) returned 200 OK with latencies significantly below baseline.\n* **Root-Cause Signal**: No active incident detected; latency improvements"
-    },
     {
       "timestamp_utc": "2026-11-18T23:45:34.379713+00:00",
       "target_repo": "streamlit/streamlit",
@@ -245,6 +237,14 @@
       "risk_score": 14.6,
       "new_commits_detected": 0,
       "summary": "* **Health:** System status is SEV-3 NOMINAL; all endpoints are reachable with 200 OK responses.\n* **Root-Cause Signal:** No active anomalies detected; latency fluctuations remain within operational bounds.\n* **Critic Ch"
+    },
+    {
+      "timestamp_utc": "2026-11-30T17:57:29.667006+00:00",
+      "target_repo": "streamlit/streamlit",
+      "severity": "SEV-3 NOMINAL",
+      "risk_score": 15.8,
+      "new_commits_detected": 5,
+      "summary": "* **Health:** Nominal (SEV-3). All external dependencies and API endpoints report 200 OK status with latencies significantly below baseline.\n* **Root-Cause Signal:** No anomalies detected. System performance is stable; o"
     }
   ],
   "seen_commit_shas": [
@@ -317,8 +317,13 @@
     "c6a6c9efc1ac6babefd78dc5f1786446de6c258a",
     "1aa6cd3b3603737a6b8e41bd2abe6d56d794160d",
     "04884fb17d902c5e8066f60bc4bcc16b371f3ab6",
-    "5f96a49730c615df4c9f40981ca05675e7d8d749"
+    "5f96a49730c615df4c9f40981ca05675e7d8d749",
+    "c3ebdbc18bf433fbca7e47468c7007d2a672893a",
+    "cca370bf8d2336dffdc172b1ff4e6498b8c0ef5b",
+    "26fc8bcf1cff83272bd066476b48beebe9a2eaf6",
+    "06a07d26269d3f83a0757593b81abb8bd4d92c7a",
+    "435a07ee60164d5c633740b763d39bb9f03eba79"
   ],
-  "total_autonomous_runs": 41,
-  "last_run_utc": "2026-11-30T05:31:21.441711+00:00"
+  "total_autonomous_runs": 42,
+  "last_run_utc": "2026-11-30T17:57:29.667006+00:00"
 }
