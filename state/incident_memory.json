@@ -1,19 +1,11 @@
 {
   "agent_name": "AegisPulse Incident Commander",
   "baseline_latency_ms": {
-    "https://api.github.com": 60.36,
-    "https://pypi.org/pypi/streamlit/json": 53.46,
-    "https://httpbin.org/status/200": 135.5
+    "https://api.github.com": 48.34,
+    "https://pypi.org/pypi/streamlit/json": 48.79,
+    "https://httpbin.org/status/200": 171.77
   },
   "incident_history": [
-    {
-      "timestamp_utc": "2026-11-18T23:45:34.379713+00:00",
-      "target_repo": "streamlit/streamlit",
-      "severity": "SEV-2 DEGRADED",
-      "risk_score": 55.8,
-      "new_commits_detected": 1,
-      "summary": "* **Health:** SEV-2 DEGRADED. System is operational but experiencing a targeted service disruption on the GitHub API endpoint.\n* **Root-Cause Signal:** API request to `api.github.com` returning 403 Forbidden; telemetry i"
-    },
     {
       "timestamp_utc": "2026-11-19T05:21:31.158006+00:00",
       "target_repo": "streamlit/streamlit",
@@ -245,6 +237,14 @@
       "risk_score": 15.8,
       "new_commits_detected": 5,
       "summary": "* **Health:** Nominal (SEV-3). All external dependencies and API endpoints report 200 OK status with latencies significantly below baseline.\n* **Root-Cause Signal:** No anomalies detected. System performance is stable; o"
+    },
+    {
+      "timestamp_utc": "2026-12-01T08:20:14.176036+00:00",
+      "target_repo": "streamlit/streamlit",
+      "severity": "SEV-3 NOMINAL",
+      "risk_score": 34.7,
+      "new_commits_detected": 2,
+      "summary": "* **Health:** System nominal (SEV-3); all endpoints responding with 200 OK and zero service outages.\n* **Root-Cause Signal:** Latency anomaly detected at `httpbin.org` (+89.2% drift), countered by improved performance at"
     }
   ],
   "seen_commit_shas": [
@@ -322,8 +322,10 @@
     "cca370bf8d2336dffdc172b1ff4e6498b8c0ef5b",
     "26fc8bcf1cff83272bd066476b48beebe9a2eaf6",
     "06a07d26269d3f83a0757593b81abb8bd4d92c7a",
-    "435a07ee60164d5c633740b763d39bb9f03eba79"
+    "435a07ee60164d5c633740b763d39bb9f03eba79",
+    "e32fc8f7f342c46ab90008236bbf839643be7a6c",
+    "8989ae1c446b84ea6f043e825f94196db8e32a24"
   ],
-  "total_autonomous_runs": 42,
-  "last_run_utc": "2026-11-30T17:57:29.667006+00:00"
+  "total_autonomous_runs": 43,
+  "last_run_utc": "2026-12-01T08:20:14.176036+00:00"
 }
