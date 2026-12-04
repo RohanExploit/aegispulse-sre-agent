@@ -2,18 +2,10 @@
   "agent_name": "AegisPulse Incident Commander",
   "baseline_latency_ms": {
     "https://api.github.com": 60.68,
-    "https://pypi.org/pypi/streamlit/json": 45.4,
-    "https://httpbin.org/status/200": 153.2
+    "https://pypi.org/pypi/streamlit/json": 45.25,
+    "https://httpbin.org/status/200": 161.3
   },
   "incident_history": [
-    {
-      "timestamp_utc": "2026-11-20T14:42:05.800533+00:00",
-      "target_repo": "streamlit/streamlit",
-      "severity": "SEV-3 NOMINAL",
-      "risk_score": 34.7,
-      "new_commits_detected": 2,
-      "summary": "* **Health:** System status is **SEV-3 NOMINAL**; all probes returned 200 OK with zero availability loss.\n* **Root-Cause Signal:** High drift detected in `httpbin.org` latency (+54.3%); upstream dependence suggests inter"
-    },
     {
       "timestamp_utc": "2026-11-20T23:32:46.935655+00:00",
       "target_repo": "streamlit/streamlit",
@@ -245,6 +237,14 @@
       "risk_score": 48.7,
       "new_commits_detected": 1,
       "summary": "**AegisPulse Incident Summary: SEV-2 DEGRADED**\n\n*   **Health:** System stable with zero outages; however, elevated latency across external dependencies indicates a degraded state.\n*   **Root-Cause Signal:** Significant "
+    },
+    {
+      "timestamp_utc": "2026-12-04T20:10:44.943140+00:00",
+      "target_repo": "streamlit/streamlit",
+      "severity": "SEV-2 DEGRADED",
+      "risk_score": 52.5,
+      "new_commits_detected": 0,
+      "summary": "* **Health Status:** SEV-2 DEGRADED. System is functional, but `api.github.com` is returning 403 Forbidden, indicating potential rate-limiting or authentication friction.\n* **Root-Cause Signal:** Correlation identified b"
     }
   ],
   "seen_commit_shas": [
@@ -341,6 +341,6 @@
     "4f889ee47ecf8afbbc7323ff7d4e99916cfeca7f",
     "f2a78682530a59adea670078a19eb51d135c8b3c"
   ],
-  "total_autonomous_runs": 46,
-  "last_run_utc": "2026-12-04T09:26:55.196187+00:00"
+  "total_autonomous_runs": 47,
+  "last_run_utc": "2026-12-04T20:10:44.943140+00:00"
 }
