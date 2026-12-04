@@ -1,19 +1,11 @@
 {
   "agent_name": "AegisPulse Incident Commander",
   "baseline_latency_ms": {
-    "https://api.github.com": 47.08,
-    "https://pypi.org/pypi/streamlit/json": 39.27,
-    "https://httpbin.org/status/200": 142.87
+    "https://api.github.com": 60.68,
+    "https://pypi.org/pypi/streamlit/json": 45.4,
+    "https://httpbin.org/status/200": 153.2
   },
   "incident_history": [
-    {
-      "timestamp_utc": "2026-11-20T00:06:48.644441+00:00",
-      "target_repo": "streamlit/streamlit",
-      "severity": "SEV-3 NOMINAL",
-      "risk_score": 34.7,
-      "new_commits_detected": 3,
-      "summary": "**AegisPulse Incident Summary: SEV-3 NOMINAL**\n\n*   **System Health:** Nominal; zero outages detected. Latency fluctuations are within operational tolerances despite localized variance.\n*   **Root-Cause Signal:** Identif"
-    },
     {
       "timestamp_utc": "2026-11-20T14:42:05.800533+00:00",
       "target_repo": "streamlit/streamlit",
@@ -245,6 +237,14 @@
       "risk_score": 15.8,
       "new_commits_detected": 6,
       "summary": "* **Health:** SEV-3 NOMINAL (Risk Score: 15.8). All 0 down, 0 high drift, and 0 DNS failures across endpoints (`api.github.com`, `pypi.org`, `httpbin.org`).\n* **Root-Cause Signal:** No active anomalies; latent suspicion "
+    },
+    {
+      "timestamp_utc": "2026-12-04T09:26:55.196187+00:00",
+      "target_repo": "streamlit/streamlit",
+      "severity": "SEV-2 DEGRADED",
+      "risk_score": 48.7,
+      "new_commits_detected": 1,
+      "summary": "**AegisPulse Incident Summary: SEV-2 DEGRADED**\n\n*   **Health:** System stable with zero outages; however, elevated latency across external dependencies indicates a degraded state.\n*   **Root-Cause Signal:** Significant "
     }
   ],
   "seen_commit_shas": [
@@ -338,8 +338,9 @@
     "2368f72ff6f74f3d1f0a43f89f96ba841b3a34fb",
     "7d5ba6eb8c594543124cb59eb4d66b757f16dc04",
     "0f279dab1a0a54d078ebbdc03a968b731c2053b8",
-    "4f889ee47ecf8afbbc7323ff7d4e99916cfeca7f"
+    "4f889ee47ecf8afbbc7323ff7d4e99916cfeca7f",
+    "f2a78682530a59adea670078a19eb51d135c8b3c"
   ],
-  "total_autonomous_runs": 45,
-  "last_run_utc": "2026-12-03T14:33:42.569768+00:00"
+  "total_autonomous_runs": 46,
+  "last_run_utc": "2026-12-04T09:26:55.196187+00:00"
 }
