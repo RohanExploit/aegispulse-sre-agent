@@ -1,19 +1,11 @@
 {
   "agent_name": "AegisPulse Incident Commander",
   "baseline_latency_ms": {
-    "https://api.github.com": 62.82,
-    "https://pypi.org/pypi/streamlit/json": 56.13,
-    "https://httpbin.org/status/200": 94.39
+    "https://api.github.com": 53.93,
+    "https://pypi.org/pypi/streamlit/json": 57.44,
+    "https://httpbin.org/status/200": 86.44
   },
   "incident_history": [
-    {
-      "timestamp_utc": "2026-11-21T22:39:43.109925+00:00",
-      "target_repo": "streamlit/streamlit",
-      "severity": "SEV-3 NOMINAL",
-      "risk_score": 14.6,
-      "new_commits_detected": 0,
-      "summary": "* **Health**: System is nominal (SEV-3); all probe responses are 200 OK with no downtime or critical drift.\n* **Root-Cause Signal**: No active incident detected; minor latency fluctuations observed (e.g., api.github.com "
-    },
     {
       "timestamp_utc": "2026-11-22T04:24:56.873307+00:00",
       "target_repo": "streamlit/streamlit",
@@ -245,6 +237,14 @@
       "risk_score": 66.5,
       "new_commits_detected": 0,
       "summary": "* **Health:** SEV-2 DEGRADED. System operational but exhibiting high latency variance and a targeted 403 failure on GitHub API integration.\n* **Root-Cause Signal:** API access denial (403) and observed 56.8% latency drif"
+    },
+    {
+      "timestamp_utc": "2026-12-06T05:07:59.735574+00:00",
+      "target_repo": "streamlit/streamlit",
+      "severity": "SEV-3 NOMINAL",
+      "risk_score": 14.6,
+      "new_commits_detected": 0,
+      "summary": "* **Health**: System is nominal (SEV-3); all probe endpoints are responsive with latency within expected bounds.\n* **Root-Cause Signal**: No evidence of degradation or service drift; observed latency fluctuations remain "
     }
   ],
   "seen_commit_shas": [
@@ -348,6 +348,6 @@
     "7d8e5cd3a79df144b1d0ff32a10b59720dec5967",
     "a215df4ecea77b0aede6709045cc0cf29d2e4b2a"
   ],
-  "total_autonomous_runs": 50,
-  "last_run_utc": "2026-12-05T23:40:45.967546+00:00"
+  "total_autonomous_runs": 51,
+  "last_run_utc": "2026-12-06T05:07:59.735574+00:00"
 }
