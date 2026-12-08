@@ -1,19 +1,11 @@
 {
   "agent_name": "AegisPulse Incident Commander",
   "baseline_latency_ms": {
-    "https://api.github.com": 83.85,
-    "https://pypi.org/pypi/streamlit/json": 59.41,
-    "https://httpbin.org/status/200": 137.66
+    "https://api.github.com": 88.09,
+    "https://pypi.org/pypi/streamlit/json": 63.91,
+    "https://httpbin.org/status/200": 138.6
   },
   "incident_history": [
-    {
-      "timestamp_utc": "2026-11-24T03:40:56.782265+00:00",
-      "target_repo": "streamlit/streamlit",
-      "severity": "SEV-3 NOMINAL",
-      "risk_score": 34.7,
-      "new_commits_detected": 8,
-      "summary": "* **Health:** System status is SEV-3 Nominal; all endpoints are reachable and returning 200 OK.\n* **Root-Cause Signal:** Detected a 69.6% latency drift on `api.github.com` requests; no DNS or service-level outages observ"
-    },
     {
       "timestamp_utc": "2026-11-24T16:54:31.774054+00:00",
       "target_repo": "streamlit/streamlit",
@@ -245,6 +237,14 @@
       "risk_score": 48.7,
       "new_commits_detected": 4,
       "summary": "* **Health:** SEV-2 DEGRADED. System is reachable, but service-wide latency has drifted significantly beyond established baselines.\n* **Root-Cause Signal:** High drift detected across multiple endpoints (max +137.9% on `"
+    },
+    {
+      "timestamp_utc": "2026-12-08T22:53:30.443507+00:00",
+      "target_repo": "streamlit/streamlit",
+      "severity": "SEV-3 NOMINAL",
+      "risk_score": 15.8,
+      "new_commits_detected": 4,
+      "summary": "* **Health:** System nominal (SEV-3); all endpoints returning 200 OK with zero availability impact.\n* **Root-Cause Signal:** Latency drifts detected (16.9%\u201325.2%) on external dependencies; no correlation found with recen"
     }
   ],
   "seen_commit_shas": [
@@ -356,8 +356,12 @@
     "b63b838872b70543ec6ba6b8875e85dd1ba17f65",
     "9232982c0532dadbccdcb689588e1d3613b4b15a",
     "ebfd024b5eadd0a0d9115affff9a248e623380ca",
-    "bad3c98a8bce5d5645f63ce51de4a23664597741"
+    "bad3c98a8bce5d5645f63ce51de4a23664597741",
+    "c8edc0540e9c1e07cbc0a9f7a3145b2fa8b71aae",
+    "5d5435adbce24cc04936a45fb0cc7c5e238baa5e",
+    "aba91915498d76e111a59dfb30afc7ce39c3afec",
+    "c380795079762ee64bd4be024c20c69781c75e8e"
   ],
-  "total_autonomous_runs": 56,
-  "last_run_utc": "2026-12-08T09:15:44.912331+00:00"
+  "total_autonomous_runs": 57,
+  "last_run_utc": "2026-12-08T22:53:30.443507+00:00"
 }
