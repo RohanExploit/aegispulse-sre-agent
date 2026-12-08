@@ -1,19 +1,11 @@
 {
   "agent_name": "AegisPulse Incident Commander",
   "baseline_latency_ms": {
-    "https://api.github.com": 59.32,
-    "https://pypi.org/pypi/streamlit/json": 54.78,
-    "https://httpbin.org/status/200": 110.43
+    "https://api.github.com": 83.85,
+    "https://pypi.org/pypi/streamlit/json": 59.41,
+    "https://httpbin.org/status/200": 137.66
   },
   "incident_history": [
-    {
-      "timestamp_utc": "2026-11-23T17:01:40.432666+00:00",
-      "target_repo": "streamlit/streamlit",
-      "severity": "SEV-3 NOMINAL",
-      "risk_score": 15.7,
-      "new_commits_detected": 0,
-      "summary": "* **Health:** SEV-3 NOMINAL (Risk Score: 15.7, 0 down, 0 high drift, 0 DNS failures). All endpoints (`api.github.com`, `pypi.org`, `httpbin.org`) responding nominally (HTTP 200).\n* **Root-Cause Signal:** No active outage"
-    },
     {
       "timestamp_utc": "2026-11-24T03:40:56.782265+00:00",
       "target_repo": "streamlit/streamlit",
@@ -245,6 +237,14 @@
       "risk_score": 15.8,
       "new_commits_detected": 6,
       "summary": "* **Health:** SEV-3 Nominal (Risk Score: 15.8; 0 outages, 0 DNS failures, 0 high-drift endpoints). All live HTTP probes (`api.github.com`, `pypi.org`, `httpbin.org`) responding nominally with improved latencies.\n* **Root"
+    },
+    {
+      "timestamp_utc": "2026-12-08T09:15:44.912331+00:00",
+      "target_repo": "streamlit/streamlit",
+      "severity": "SEV-2 DEGRADED",
+      "risk_score": 48.7,
+      "new_commits_detected": 4,
+      "summary": "* **Health:** SEV-2 DEGRADED. System is reachable, but service-wide latency has drifted significantly beyond established baselines.\n* **Root-Cause Signal:** High drift detected across multiple endpoints (max +137.9% on `"
     }
   ],
   "seen_commit_shas": [
@@ -352,8 +352,12 @@
     "fe1f8240a239513892b6a7f0adae508dd396570e",
     "77a14dcea91b49868af18855b286ff5c89bedc26",
     "678ca7b137bd4ad622decda986e832f47f810755",
-    "3f4c99abee89effa0895084244fec8fe4a44eb0f"
+    "3f4c99abee89effa0895084244fec8fe4a44eb0f",
+    "b63b838872b70543ec6ba6b8875e85dd1ba17f65",
+    "9232982c0532dadbccdcb689588e1d3613b4b15a",
+    "ebfd024b5eadd0a0d9115affff9a248e623380ca",
+    "bad3c98a8bce5d5645f63ce51de4a23664597741"
   ],
-  "total_autonomous_runs": 55,
-  "last_run_utc": "2026-12-07T18:04:04.614263+00:00"
+  "total_autonomous_runs": 56,
+  "last_run_utc": "2026-12-08T09:15:44.912331+00:00"
 }
