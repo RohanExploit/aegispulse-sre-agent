@@ -1,19 +1,11 @@
 {
   "agent_name": "AegisPulse Incident Commander",
   "baseline_latency_ms": {
-    "https://api.github.com": 67.89,
-    "https://pypi.org/pypi/streamlit/json": 50.78,
-    "https://httpbin.org/status/200": 197.66
+    "https://api.github.com": 90.12,
+    "https://pypi.org/pypi/streamlit/json": 48.3,
+    "https://httpbin.org/status/200": 201.72
   },
   "incident_history": [
-    {
-      "timestamp_utc": "2026-11-29T14:50:36.550977+00:00",
-      "target_repo": "streamlit/streamlit",
-      "severity": "SEV-3 NOMINAL",
-      "risk_score": 31.4,
-      "new_commits_detected": 0,
-      "summary": "**AegisPulse Incident Report: SEV-3 NOMINAL**\n\n*   **Health:** System stable; all endpoints returning 200 OK. No outages detected.\n*   **Root-Cause Signal:** Elevated latency drift (67.7%) detected on `api.github.com` pr"
-    },
     {
       "timestamp_utc": "2026-11-29T23:35:36.040207+00:00",
       "target_repo": "streamlit/streamlit",
@@ -245,12 +237,17 @@
       "risk_score": 34.7,
       "new_commits_detected": 8,
       "summary": "**AegisPulse Incident Summary: SEV-3 NOMINAL**\n\n*   **Health:** System stable; all endpoints returning 200 OK. No service outages detected.\n*   **Root-Cause Signal:** Elevated latency (137% drift) detected on `api.github"
+    },
+    {
+      "timestamp_utc": "2026-12-16T23:40:53.099604+00:00",
+      "target_repo": "streamlit/streamlit",
+      "severity": "SEV-3 NOMINAL",
+      "risk_score": 34.7,
+      "new_commits_detected": 3,
+      "summary": "**AegisPulse Incident Summary: SEV-3 NOMINAL**\n\n*   **System Health:** Nominal. All probes returned HTTP 200; zero service outages or DNS failures detected.\n*   **Root-Cause Signal:** Detected a 109% latency drift on `ap"
     }
   ],
   "seen_commit_shas": [
-    "93117676ecbdca58b1d371d3323649007392f5f3",
-    "4a118d330661dbbc311c8056b5df19cab369f08f",
-    "d434f3cc96814fae27190896ac5bcce6ffedfac3",
     "2209b4f7796893f930f859d8730712a1c032fff2",
     "ca51c5ff137604207a1fca46642f30d5e6e21011",
     "89e9f92ba3460f064f3402c0ddba8cf3abd0ccf8",
@@ -397,8 +394,11 @@
     "5d980fd6ef8c807df02dc34fc5de00e40180d69e",
     "b42d516a2ec0802b3150f7f462bdb438559a3cc0",
     "36ab180df9659953943ac01416c137ad9998caa2",
-    "1ef6624c3b2ac484382df520caf23da86a18aa71"
+    "1ef6624c3b2ac484382df520caf23da86a18aa71",
+    "980860a8ce5e89eeaeb7e5922f601b03bb3c5c7a",
+    "a8cb89550ae7f4640378b46cfc42ff3f8f61f26b",
+    "8ab600082c7fda698d2e58d82b3996e9a1c09069"
   ],
-  "total_autonomous_runs": 68,
-  "last_run_utc": "2026-12-16T16:33:27.360104+00:00"
+  "total_autonomous_runs": 69,
+  "last_run_utc": "2026-12-16T23:40:53.099604+00:00"
 }
