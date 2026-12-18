@@ -2,18 +2,10 @@
   "agent_name": "AegisPulse Incident Commander",
   "baseline_latency_ms": {
     "https://api.github.com": 55.99,
-    "https://pypi.org/pypi/streamlit/json": 46.95,
-    "https://httpbin.org/status/200": 194.64
+    "https://pypi.org/pypi/streamlit/json": 44.98,
+    "https://httpbin.org/status/200": 189.32
   },
   "incident_history": [
-    {
-      "timestamp_utc": "2026-12-03T14:33:42.569768+00:00",
-      "target_repo": "streamlit/streamlit",
-      "severity": "SEV-3 NOMINAL",
-      "risk_score": 15.8,
-      "new_commits_detected": 6,
-      "summary": "* **Health:** SEV-3 NOMINAL (Risk Score: 15.8). All 0 down, 0 high drift, and 0 DNS failures across endpoints (`api.github.com`, `pypi.org`, `httpbin.org`).\n* **Root-Cause Signal:** No active anomalies; latent suspicion "
-    },
     {
       "timestamp_utc": "2026-12-04T09:26:55.196187+00:00",
       "target_repo": "streamlit/streamlit",
@@ -245,10 +237,17 @@
       "risk_score": 15.8,
       "new_commits_detected": 2,
       "summary": "* **Health**: System status is SEV-3 Nominal; all endpoints are responding (HTTP 200) with zero downtime or DNS failures detected.\n* **Root-Cause Signal**: No active degradation identified; minor latency fluctuations obs"
+    },
+    {
+      "timestamp_utc": "2026-12-18T17:12:22.784464+00:00",
+      "target_repo": "streamlit/streamlit",
+      "severity": "SEV-2 DEGRADED",
+      "risk_score": 55.8,
+      "new_commits_detected": 1,
+      "summary": "* **Health:** SEV-2 DEGRADED. System is experiencing intermittent service impacts with one confirmed probe failure.\n* **Root-Cause Signal:** GitHub API probe returned 403 Forbidden; suspected interaction with commit `b71"
     }
   ],
   "seen_commit_shas": [
-    "afefb9657db900a646918a69b9f84bc83ffba1c9",
     "fc52b2ccc783161a80c5db211fd63b3257ee2a88",
     "87ebf36e34594a2deac689dcf37ddf84189d8e4d",
     "b475dc4ef17bd11c52814e50696283cd31ab5f19",
@@ -397,8 +396,9 @@
     "c8f50090f9b8159f43e48af979f807fc1d0bd397",
     "58113040e38cb365ec9e14f40c596a53bae6b20a",
     "563a4fb8c1b06c0f9eba754c8a91c6b0c43d0e83",
-    "9c40152f9c6751a5544e2715ff1b70927a5a7550"
+    "9c40152f9c6751a5544e2715ff1b70927a5a7550",
+    "b71e9a400000"
   ],
-  "total_autonomous_runs": 74,
-  "last_run_utc": "2026-12-18T11:50:49.396199+00:00"
+  "total_autonomous_runs": 75,
+  "last_run_utc": "2026-12-18T17:12:22.784464+00:00"
 }
