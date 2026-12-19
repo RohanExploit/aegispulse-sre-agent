@@ -1,19 +1,11 @@
 {
   "agent_name": "AegisPulse Incident Commander",
   "baseline_latency_ms": {
-    "https://api.github.com": 60.52,
-    "https://pypi.org/pypi/streamlit/json": 37.76,
-    "https://httpbin.org/status/200": 167.74
+    "https://api.github.com": 75.66,
+    "https://pypi.org/pypi/streamlit/json": 47.46,
+    "https://httpbin.org/status/200": 161.97
   },
   "incident_history": [
-    {
-      "timestamp_utc": "2026-12-04T20:10:44.943140+00:00",
-      "target_repo": "streamlit/streamlit",
-      "severity": "SEV-2 DEGRADED",
-      "risk_score": 52.5,
-      "new_commits_detected": 0,
-      "summary": "* **Health Status:** SEV-2 DEGRADED. System is functional, but `api.github.com` is returning 403 Forbidden, indicating potential rate-limiting or authentication friction.\n* **Root-Cause Signal:** Correlation identified b"
-    },
     {
       "timestamp_utc": "2026-12-05T05:29:46.491608+00:00",
       "target_repo": "streamlit/streamlit",
@@ -245,6 +237,14 @@
       "risk_score": 16.6,
       "new_commits_detected": 8,
       "summary": "* **Health:** System status is SEV-3 NOMINAL; all endpoints are reachable with zero outages and zero DNS failures.\n* **Root-Cause Signal:** Latency variances (GitHub +27%, PyPI -53%) remain within acceptable operational "
+    },
+    {
+      "timestamp_utc": "2026-12-19T03:23:39.217057+00:00",
+      "target_repo": "streamlit/streamlit",
+      "severity": "SEV-2 DEGRADED",
+      "risk_score": 47.6,
+      "new_commits_detected": 0,
+      "summary": "* **Health:** SEV-2 DEGRADED. System is reachable, but service latency is elevated with significant positive drift (83-85%) observed on critical external dependencies.\n* **Root-Cause Signal:** Correlated latency spikes s"
     }
   ],
   "seen_commit_shas": [
@@ -399,6 +399,6 @@
     "6511e35306007cbc0bacd4d1ea3831ae2cf49269",
     "6ac0c9e0d6380ced8e6c16beaf7a802cef879cc4"
   ],
-  "total_autonomous_runs": 76,
-  "last_run_utc": "2026-12-18T21:28:52.378269+00:00"
+  "total_autonomous_runs": 77,
+  "last_run_utc": "2026-12-19T03:23:39.217057+00:00"
 }
