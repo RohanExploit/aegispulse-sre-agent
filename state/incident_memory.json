@@ -2,18 +2,10 @@
   "agent_name": "AegisPulse Incident Commander",
   "baseline_latency_ms": {
     "https://api.github.com": 61.06,
-    "https://pypi.org/pypi/streamlit/json": 35.59,
-    "https://httpbin.org/status/200": 126.67
+    "https://pypi.org/pypi/streamlit/json": 39.61,
+    "https://httpbin.org/status/200": 144.29
   },
   "incident_history": [
-    {
-      "timestamp_utc": "2026-12-17T21:40:26.489456+00:00",
-      "target_repo": "streamlit/streamlit",
-      "severity": "SEV-3 NOMINAL",
-      "risk_score": 15.8,
-      "new_commits_detected": 4,
-      "summary": "**AegisPulse Incident Summary: SEV-3 NOMINAL**\n\n*   **System Health:** Nominal; zero outages, zero DNS failures, and all probe status codes are 200.\n*   **Root-Cause Signal:** No actionable incidents detected. Latency dr"
-    },
     {
       "timestamp_utc": "2026-12-18T03:28:54.123302+00:00",
       "target_repo": "streamlit/streamlit",
@@ -245,6 +237,14 @@
       "risk_score": 15.8,
       "new_commits_detected": 2,
       "summary": "**AegisPulse Incident Summary**\n\n*   **Health:** Nominal (SEV-3); all monitored endpoints are responding with 200 OK statuses and latency well within historical baselines.\n*   **Root-Cause Signal:** No anomalies detected"
+    },
+    {
+      "timestamp_utc": "2026-12-26T21:16:03.735573+00:00",
+      "target_repo": "streamlit/streamlit",
+      "severity": "SEV-2 DEGRADED",
+      "risk_score": 52.5,
+      "new_commits_detected": 0,
+      "summary": "* **Health:** SEV-2 DEGRADED. System is operational but experiencing isolated 403 failures on `api.github.com` and inconsistent latency across upstream dependencies.\n* **Root-Cause Signal:** GitHub API 403 status suggest"
     }
   ],
   "seen_commit_shas": [
@@ -399,6 +399,6 @@
     "8726ddc00515e26bd35f4aff904596747ac3f4be",
     "c3f3cc49b402dd5f4140cbaa6a4b2d2d017c5472"
   ],
-  "total_autonomous_runs": 101,
-  "last_run_utc": "2026-12-26T12:13:14.771363+00:00"
+  "total_autonomous_runs": 102,
+  "last_run_utc": "2026-12-26T21:16:03.735573+00:00"
 }
