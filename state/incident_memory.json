@@ -1,19 +1,11 @@
 {
   "agent_name": "AegisPulse Incident Commander",
   "baseline_latency_ms": {
-    "https://api.github.com": 54.56,
-    "https://pypi.org/pypi/streamlit/json": 42.72,
-    "https://httpbin.org/status/200": 107.64
+    "https://api.github.com": 64.14,
+    "https://pypi.org/pypi/streamlit/json": 56.66,
+    "https://httpbin.org/status/200": 120.47
   },
   "incident_history": [
-    {
-      "timestamp_utc": "2026-12-18T17:12:22.784464+00:00",
-      "target_repo": "streamlit/streamlit",
-      "severity": "SEV-2 DEGRADED",
-      "risk_score": 55.8,
-      "new_commits_detected": 1,
-      "summary": "* **Health:** SEV-2 DEGRADED. System is experiencing intermittent service impacts with one confirmed probe failure.\n* **Root-Cause Signal:** GitHub API probe returned 403 Forbidden; suspected interaction with commit `b71"
-    },
     {
       "timestamp_utc": "2026-12-18T21:28:52.378269+00:00",
       "target_repo": "streamlit/streamlit",
@@ -245,6 +237,14 @@
       "risk_score": 14.6,
       "new_commits_detected": 0,
       "summary": "**AegisPulse Incident Summary**\n\n*   **Health:** Nominal (SEV-3); all probed endpoints returned 200 OK with latency significantly below established baselines.\n*   **Root-Cause Signal:** No active outage detected. High dr"
+    },
+    {
+      "timestamp_utc": "2026-12-27T21:45:44.726821+00:00",
+      "target_repo": "streamlit/streamlit",
+      "severity": "SEV-2 DEGRADED",
+      "risk_score": 45.4,
+      "new_commits_detected": 0,
+      "summary": "**AegisPulse Incident Report: SEV-2 DEGRADED**\n\n*   **Health:** System remains operational (0 down) but exhibits significant latency degradation; risk score currently 45.4.\n*   **Root-Cause Signal:** Two high-drift indic"
     }
   ],
   "seen_commit_shas": [
@@ -399,6 +399,6 @@
     "8726ddc00515e26bd35f4aff904596747ac3f4be",
     "c3f3cc49b402dd5f4140cbaa6a4b2d2d017c5472"
   ],
-  "total_autonomous_runs": 104,
-  "last_run_utc": "2026-12-27T12:27:45.077253+00:00"
+  "total_autonomous_runs": 105,
+  "last_run_utc": "2026-12-27T21:45:44.726821+00:00"
 }
