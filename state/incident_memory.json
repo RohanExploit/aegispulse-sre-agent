@@ -1,19 +1,11 @@
 {
   "agent_name": "AegisPulse Incident Commander",
   "baseline_latency_ms": {
-    "https://api.github.com": 73.07,
-    "https://pypi.org/pypi/streamlit/json": 59.31,
-    "https://httpbin.org/status/200": 145.79
+    "https://api.github.com": 79.02,
+    "https://pypi.org/pypi/streamlit/json": 57.81,
+    "https://httpbin.org/status/200": 150.5
   },
   "incident_history": [
-    {
-      "timestamp_utc": "2026-12-20T20:57:50.690887+00:00",
-      "target_repo": "streamlit/streamlit",
-      "severity": "SEV-3 NOMINAL",
-      "risk_score": 15.8,
-      "new_commits_detected": 1,
-      "summary": "* **Health:** System status is **SEV-3 NOMINAL**. All probes passed with zero downtime and minimal drift.\n* **Root-Cause Signal:** No active incidents detected. Latency fluctuations are within standard operating variance"
-    },
     {
       "timestamp_utc": "2026-12-21T03:25:30.528925+00:00",
       "target_repo": "streamlit/streamlit",
@@ -245,6 +237,14 @@
       "risk_score": 48.7,
       "new_commits_detected": 8,
       "summary": "**AegisPulse Incident Summary: SEV-2 DEGRADED**\n\n* **Health:** System is operational (0 down) but experiencing significant tail-latency degradation across external dependencies.\n* **Root-Cause Signal:** Latency drift det"
+    },
+    {
+      "timestamp_utc": "2026-12-31T04:36:00.892395+00:00",
+      "target_repo": "streamlit/streamlit",
+      "severity": "SEV-3 NOMINAL",
+      "risk_score": 14.6,
+      "new_commits_detected": 0,
+      "summary": "* **Health**: System is SEV-3 NOMINAL; all endpoints are reachable with no downtime or DNS failures.\n* **Root-Cause Signal**: No active incident detected. Latency variance (e.g., GitHub API +27%) is within normal fluctua"
     }
   ],
   "seen_commit_shas": [
@@ -399,6 +399,6 @@
     "ab1d21719f2d5b804dfcd032be9398ddf683a003",
     "c7de649f7ae46e4c323363304fecb77c63b4b7c4"
   ],
-  "total_autonomous_runs": 113,
-  "last_run_utc": "2026-12-30T23:09:34.969439+00:00"
+  "total_autonomous_runs": 114,
+  "last_run_utc": "2026-12-31T04:36:00.892395+00:00"
 }
