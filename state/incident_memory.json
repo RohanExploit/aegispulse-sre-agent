@@ -1,19 +1,11 @@
 {
   "agent_name": "AegisPulse Incident Commander",
   "baseline_latency_ms": {
-    "https://api.github.com": 81.36,
-    "https://pypi.org/pypi/streamlit/json": 47.36,
-    "https://httpbin.org/status/200": 179.37
+    "https://api.github.com": 82.93,
+    "https://pypi.org/pypi/streamlit/json": 56.43,
+    "https://httpbin.org/status/200": 167.83
   },
   "incident_history": [
-    {
-      "timestamp_utc": "2026-12-22T13:17:07.855492+00:00",
-      "target_repo": "streamlit/streamlit",
-      "severity": "SEV-3 NOMINAL",
-      "risk_score": 34.7,
-      "new_commits_detected": 7,
-      "summary": "* **Health:** Nominal (SEV-3). Zero outages detected; all endpoints returning 200 OK.\n* **Root-Cause Signal:** High latency drift (150.6%) observed on `httpbin.org`. No evidence of systemic DNS or connectivity failures.\n"
-    },
     {
       "timestamp_utc": "2026-12-22T22:40:25.493451+00:00",
       "target_repo": "streamlit/streamlit",
@@ -245,6 +237,14 @@
       "risk_score": 10.8,
       "new_commits_detected": 3,
       "summary": "* **Health**: System is nominal (SEV-3); all probe endpoints are responsive with zero downtime or DNS failures.\n* **Root-Cause Signal**: No active incident; latency fluctuations remain within acceptable operational varia"
+    },
+    {
+      "timestamp_utc": "2027-01-01T23:05:14.408604+00:00",
+      "target_repo": "streamlit/streamlit",
+      "severity": "SEV-3 NOMINAL",
+      "risk_score": 26.4,
+      "new_commits_detected": 0,
+      "summary": "* **Health:** System nominal (SEV-3); all endpoints returning 200 OK with zero DNS failures.\n* **Root-Cause Signal:** High latency drift (63.9%) detected on the PyPI integration; no service-wide outage identified.\n* **Cr"
     }
   ],
   "seen_commit_shas": [
@@ -399,6 +399,6 @@
     "cbea046777b6913f470ad12ec9428fb106041c6a",
     "09306a1f70b7363c364feb7943e654ad0a973e30"
   ],
-  "total_autonomous_runs": 118,
-  "last_run_utc": "2027-01-01T14:17:42.336164+00:00"
+  "total_autonomous_runs": 119,
+  "last_run_utc": "2027-01-01T23:05:14.408604+00:00"
 }
